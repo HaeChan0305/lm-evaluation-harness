@@ -1,0 +1,33 @@
+dataset_path: TIGER-Lab/MMLU-Pro
+test_split: test
+output_type: generate_until
+doc_to_text: !function utils.mmlu_pro_doc_to_text
+doc_to_target: answer
+repeats: 8
+filter_list:
+  - name: "boxed-extract"
+    filter:
+      - function: "regex"
+        regex_pattern: '\\boxed\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\}'
+        group_select: -1
+        fallback: "[invalid]"
+      - function: "take_first"
+generation_kwargs:
+  until:
+    - "Question:"
+    - "\n\n\n"
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+num_fewshot: 0
+process_results: !function utils.process_results_pass_at_k
+metric_list:
+  - metric: pass_at_k
+    aggregation: mean
+    higher_is_better: true
+  - metric: accuracy_at_k
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0
+

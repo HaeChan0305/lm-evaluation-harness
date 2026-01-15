@@ -1,0 +1,66 @@
+dataset_path: HAERAE-HUB/HRM8K
+dataset_name: GSM8K
+task: hrm8k_gsm8k_haechan
+output_type: generate_until
+test_split: test
+doc_to_target: '{{answer if answer is defined else target}}'
+doc_to_text: 'Q: {{question}}
+
+  A:'
+fewshot_config:
+  sampler: first_n
+  samples:
+    - question: 숲에는 나무가 15그루 있다. 오늘 숲 일꾼들이 나무를 심을 예정이다. 작업이 끝난 후에는 나무가 21그루가 된다. 숲 일꾼들은 오늘 몇 그루의 나무를 심었는가?
+      target: 원래는 나무가 15그루 있었다. 그 후 더 많은 나무가 심겨 21그루가 되었다. 따라서 심은 나무는 21 - 15 = 6그루이다. 정답은 6.
+    - question: 주차장에 자동차가 3대 있는데 2대가 추가로 도착했다면, 주차장에는 자동차가 몇 대 있는가?
+      target: 원래 자동차가 3대 있었다. 2대가 도착했다. 3 + 2 = 5. 정답은 5.
+    - question: Leah는 초콜릿이 32개 있었고 그녀의 여동생은 42개를 가지고 있었다. 그들이 35개를 먹었다면, 둘이 합쳐서 얼마가 남았는가?
+      target: 원래 Leah는 초콜릿 32개를 가지고 있었다. 여동생은 42개를 가지고 있었다. 그래서 둘이 합쳐 32 + 42 = 74개였다. 35개를 먹은 후에는 74 - 35 = 39개가 남았다. 정답은 39.
+    - question: Jason은 사탕 20개를 가지고 있었다. 그는 Denny에게 사탕을 몇 개 주었다. 이제 Jason에게는 사탕이 12개 남아 있다. Jason은 Denny에게 사탕을 몇 개 주었는가?
+      target: Jason은 처음에 사탕 20개를 가지고 있었다. Denny에게 일부를 준 후 12개가 남았다. 따라서 준 양은 20 - 12 = 8개이다. 정답은 8.
+    - question: Shawn에게는 장난감이 다섯 개 있다. 크리스마스에 엄마와 아빠에게서 각각 두 개의 장난감을 받았다. 지금 Shawn은 장난감이 몇 개 있는가?
+      target: Shawn은 처음에 장난감 5개가 있었다. 엄마와 아빠에게서 각각 2개씩 받아 총 4개가 추가되었다. 5 + 4 = 9. 정답은 9.
+    - question: 서버실에는 컴퓨터가 아홉 대 있었다. 월요일부터 목요일까지 매일 컴퓨터가 다섯 대씩 추가 설치되었다. 서버실에는 지금 컴퓨터가 몇 대 있는가?
+      target: 원래 컴퓨터가 9대 있었다. 4일 동안 매일 5대씩 추가되었으므로 5 * 4 = 20대가 더해졌다. 9 + 20 = 29. 정답은 29.
+    - question: Michael은 골프공이 58개 있었다. 화요일에 그는 골프공 23개를 잃어버렸고, 수요일에는 2개를 더 잃어버렸다. 수요일이 끝났을 때 그는 골프공이 몇 개 남아 있었는가?
+      target: Michael은 처음에 골프공 58개가 있었다. 화요일에 23개를 잃어버린 후 58 - 23 = 35개가 남았다. 수요일에 2개를 더 잃어 35 - 2 = 33개가 되었다. 정답은 33.
+    - question: Olivia는 23달러를 가지고 있다. 그녀는 베이글을 개당 3달러에 5개 샀다. 그녀에게는 돈이 얼마 남았는가?
+      target: Olivia는 23달러를 가지고 있었다. 베이글 5개를 1개당 3달러에 사면 총 5 x 3 = 15달러이다. 따라서 그녀에게는 23 - 15 = 8달러가 남는다. 정답은 8.
+
+filter_list:
+- filter:
+  - function: regex
+    regex_pattern: 정답은 (\-?[0-9\.\,]+).
+  - function: take_first
+  name: strict-match
+- filter:
+  - function: regex
+    group_select: -1
+    regex_pattern: (-?[$0-9.,]{2,})|(-?[0-9]+)
+  - function: take_first
+  name: flexible-extract
+generation_kwargs:
+  do_sample: false
+  until:
+  - 'Q:'
+  - </s>
+  - <|im_end|>
+tag:
+- chain_of_thought
+metadata:
+  version: 3.0
+metric_list:
+- aggregation: mean
+  higher_is_better: true
+  ignore_case: true
+  ignore_punctuation: false
+  metric: exact_match
+  regexes_to_ignore:
+  - ','
+  - \$
+  - '(?s).*#### '
+  - \.$
+  - '\.0$'
+num_fewshot: 4
+repeats: 1
+

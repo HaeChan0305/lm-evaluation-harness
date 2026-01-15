@@ -1,0 +1,4 @@
+include: _default_template_yaml
+task: mmlu_pro_boxed_engineering
+process_docs: !function utils.mmlu_pro_process_engineering
+

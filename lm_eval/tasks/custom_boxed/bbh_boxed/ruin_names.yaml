@@ -1,0 +1,4 @@
+dataset_name: "ruin_names"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_ruin_names"
+

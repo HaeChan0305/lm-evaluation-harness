@@ -1,0 +1,4 @@
+dataset_name: "salient_translation_error_detection"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_salient_translation_error_detection"
+

@@ -1,0 +1,4 @@
+dataset_name: "snarks"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_snarks"
+

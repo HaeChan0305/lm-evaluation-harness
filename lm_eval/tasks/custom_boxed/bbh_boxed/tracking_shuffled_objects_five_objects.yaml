@@ -1,0 +1,4 @@
+dataset_name: "tracking_shuffled_objects_five_objects"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_tracking_shuffled_objects_five_objects"
+

@@ -1,0 +1,2674 @@
+{
+  "results": {
+    "kmmlu": {
+      "acc,none": 0.6985726520125607,
+      "acc_stderr,none": 0.0023881753591263157,
+      "alias": "kmmlu"
+    },
+    "kmmlu_applied_science": {
+      "acc,none": 0.6639655172413793,
+      "acc_stderr,none": 0.004310572246707466,
+      "alias": " - kmmlu_applied_science"
+    },
+    "kmmlu_aviation_engineering_and_maintenance": {
+      "alias": "  - kmmlu_aviation_engineering_and_maintenance",
+      "acc,none": 0.699,
+      "acc_stderr,none": 0.01451239503354321
+    },
+    "kmmlu_electronics_engineering": {
+      "alias": "  - kmmlu_electronics_engineering",
+      "acc,none": 0.793,
+      "acc_stderr,none": 0.012818553557844009
+    },
+    "kmmlu_energy_management": {
+      "alias": "  - kmmlu_energy_management",
+      "acc,none": 0.578,
+      "acc_stderr,none": 0.015625625112620622
+    },
+    "kmmlu_environmental_science": {
+      "alias": "  - kmmlu_environmental_science",
+      "acc,none": 0.521,
+      "acc_stderr,none": 0.015805341148131185
+    },
+    "kmmlu_gas_technology_and_engineering": {
+      "alias": "  - kmmlu_gas_technology_and_engineering",
+      "acc,none": 0.583,
+      "acc_stderr,none": 0.015599819048769583
+    },
+    "kmmlu_geomatics": {
+      "alias": "  - kmmlu_geomatics",
+      "acc,none": 0.621,
+      "acc_stderr,none": 0.015349091002225332
+    },
+    "kmmlu_industrial_engineer": {
+      "alias": "  - kmmlu_industrial_engineer",
+      "acc,none": 0.649,
+      "acc_stderr,none": 0.015100563798316508
+    },
+    "kmmlu_machine_design_and_manufacturing": {
+      "alias": "  - kmmlu_machine_design_and_manufacturing",
+      "acc,none": 0.745,
+      "acc_stderr,none": 0.013790038620872863
+    },
+    "kmmlu_maritime_engineering": {
+      "alias": "  - kmmlu_maritime_engineering",
+      "acc,none": 0.7066666666666667,
+      "acc_stderr,none": 0.018602640813162003
+    },
+    "kmmlu_nondestructive_testing": {
+      "alias": "  - kmmlu_nondestructive_testing",
+      "acc,none": 0.675,
+      "acc_stderr,none": 0.01481872445909548
+    },
+    "kmmlu_railway_and_automotive_engineering": {
+      "alias": "  - kmmlu_railway_and_automotive_engineering",
+      "acc,none": 0.596,
+      "acc_stderr,none": 0.015524980677122437
+    },
+    "kmmlu_telecommunications_and_wireless_technology": {
+      "alias": "  - kmmlu_telecommunications_and_wireless_technology",
+      "acc,none": 0.818,
+      "acc_stderr,none": 0.0122075806376622
+    },
+    "kmmlu_humss": {
+      "acc,none": 0.7625730994152047,
+      "acc_stderr,none": 0.005889223859167841,
+      "alias": " - kmmlu_humss"
+    },
+    "kmmlu_accounting": {
+      "alias": "  - kmmlu_accounting",
+      "acc,none": 0.76,
+      "acc_stderr,none": 0.04292346959909278
+    },
+    "kmmlu_criminal_law": {
+      "alias": "  - kmmlu_criminal_law",
+      "acc,none": 0.625,
+      "acc_stderr,none": 0.03431856376795913
+    },
+    "kmmlu_economics": {
+      "alias": "  - kmmlu_economics",
+      "acc,none": 0.823076923076923,
+      "acc_stderr,none": 0.0335983228834795
+    },
+    "kmmlu_education": {
+      "alias": "  - kmmlu_education",
+      "acc,none": 0.88,
+      "acc_stderr,none": 0.032659863237109045
+    },
+    "kmmlu_korean_history": {
+      "alias": "  - kmmlu_korean_history",
+      "acc,none": 0.56,
+      "acc_stderr,none": 0.049888765156985884
+    },
+    "kmmlu_law": {
+      "alias": "  - kmmlu_law",
+      "acc,none": 0.732,
+      "acc_stderr,none": 0.014013292702729519
+    },
+    "kmmlu_management": {
+      "alias": "  - kmmlu_management",
+      "acc,none": 0.761,
+      "acc_stderr,none": 0.013493000446937704
+    },
+    "kmmlu_political_science_and_sociology": {
+      "alias": "  - kmmlu_political_science_and_sociology",
+      "acc,none": 0.81,
+      "acc_stderr,none": 0.022687347113832967
+    },
+    "kmmlu_psychology": {
+      "alias": "  - kmmlu_psychology",
+      "acc,none": 0.774,
+      "acc_stderr,none": 0.013232501619085452
+    },
+    "kmmlu_social_welfare": {
+      "alias": "  - kmmlu_social_welfare",
+      "acc,none": 0.822,
+      "acc_stderr,none": 0.012102167676183571
+    },
+    "kmmlu_taxation": {
+      "alias": "  - kmmlu_taxation",
+      "acc,none": 0.64,
+      "acc_stderr,none": 0.03402629784040012
+    },
+    "kmmlu_other": {
+      "acc,none": 0.6873809523809524,
+      "acc_stderr,none": 0.00491050150117546,
+      "alias": " - kmmlu_other"
+    },
+    "kmmlu_agricultural_sciences": {
+      "alias": "  - kmmlu_agricultural_sciences",
+      "acc,none": 0.571,
+      "acc_stderr,none": 0.015658997547870177
+    },
+    "kmmlu_construction": {
+      "alias": "  - kmmlu_construction",
+      "acc,none": 0.582,
+      "acc_stderr,none": 0.015605111967541904
+    },
+    "kmmlu_fashion": {
+      "alias": "  - kmmlu_fashion",
+      "acc,none": 0.667,
+      "acc_stderr,none": 0.014910846164230029
+    },
+    "kmmlu_food_processing": {
+      "alias": "  - kmmlu_food_processing",
+      "acc,none": 0.645,
+      "acc_stderr,none": 0.015139491543780598
+    },
+    "kmmlu_health": {
+      "alias": "  - kmmlu_health",
+      "acc,none": 0.8,
+      "acc_stderr,none": 0.04020151261036849
+    },
+    "kmmlu_interior_architecture_and_design": {
+      "alias": "  - kmmlu_interior_architecture_and_design",
+      "acc,none": 0.832,
+      "acc_stderr,none": 0.011828605831454352
+    },
+    "kmmlu_marketing": {
+      "alias": "  - kmmlu_marketing",
+      "acc,none": 0.9,
+      "acc_stderr,none": 0.00949157995752499
+    },
+    "kmmlu_patent": {
+      "alias": "  - kmmlu_patent",
+      "acc,none": 0.67,
+      "acc_stderr,none": 0.04725815626252609
+    },
+    "kmmlu_public_safety": {
+      "alias": "  - kmmlu_public_safety",
+      "acc,none": 0.648,
+      "acc_stderr,none": 0.015110404505648562
+    },
+    "kmmlu_real_estate": {
+      "alias": "  - kmmlu_real_estate",
+      "acc,none": 0.84,
+      "acc_stderr,none": 0.025988014245457665
+    },
+    "kmmlu_refrigerating_machinery": {
+      "alias": "  - kmmlu_refrigerating_machinery",
+      "acc,none": 0.614,
+      "acc_stderr,none": 0.015402637476784335
+    },
+    "kmmlu_stem": {
+      "acc,none": 0.7154545454545455,
+      "acc_stderr,none": 0.004384434644774813,
+      "alias": " - kmmlu_stem"
+    },
+    "kmmlu_biology": {
+      "alias": "  - kmmlu_biology",
+      "acc,none": 0.666,
+      "acc_stderr,none": 0.014922019523732928
+    },
+    "kmmlu_chemical_engineering": {
+      "alias": "  - kmmlu_chemical_engineering",
+      "acc,none": 0.671,
+      "acc_stderr,none": 0.014865395385928355
+    },
+    "kmmlu_chemistry": {
+      "alias": "  - kmmlu_chemistry",
+      "acc,none": 0.7633333333333333,
+      "acc_stderr,none": 0.01736649795856476
+    },
+    "kmmlu_civil_engineering": {
+      "alias": "  - kmmlu_civil_engineering",
+      "acc,none": 0.598,
+      "acc_stderr,none": 0.015512467135714959
+    },
+    "kmmlu_computer_science": {
+      "alias": "  - kmmlu_computer_science",
+      "acc,none": 0.899,
+      "acc_stderr,none": 0.009533618929341046
+    },
+    "kmmlu_ecology": {
+      "alias": "  - kmmlu_ecology",
+      "acc,none": 0.704,
+      "acc_stderr,none": 0.01444273494157504
+    },
+    "kmmlu_electrical_engineering": {
+      "alias": "  - kmmlu_electrical_engineering",
+      "acc,none": 0.597,
+      "acc_stderr,none": 0.015518757419066512
+    },
+    "kmmlu_information_technology": {
+      "alias": "  - kmmlu_information_technology",
+      "acc,none": 0.891,
+      "acc_stderr,none": 0.009859828407037124
+    },
+    "kmmlu_materials_engineering": {
+      "alias": "  - kmmlu_materials_engineering",
+      "acc,none": 0.778,
+      "acc_stderr,none": 0.013148721948877349
+    },
+    "kmmlu_math": {
+      "alias": "  - kmmlu_math",
+      "acc,none": 0.3933333333333333,
+      "acc_stderr,none": 0.028250090846760858
+    },
+    "kmmlu_mechanical_engineering": {
+      "alias": "  - kmmlu_mechanical_engineering",
+      "acc,none": 0.703,
+      "acc_stderr,none": 0.01445683229480096
+    }
+  },
+  "groups": {
+    "kmmlu": {
+      "acc,none": 0.6985726520125607,
+      "acc_stderr,none": 0.0023881753591263157,
+      "alias": "kmmlu"
+    },
+    "kmmlu_applied_science": {
+      "acc,none": 0.6639655172413793,
+      "acc_stderr,none": 0.004310572246707466,
+      "alias": " - kmmlu_applied_science"
+    },
+    "kmmlu_humss": {
+      "acc,none": 0.7625730994152047,
+      "acc_stderr,none": 0.005889223859167841,
+      "alias": " - kmmlu_humss"
+    },
+    "kmmlu_other": {
+      "acc,none": 0.6873809523809524,
+      "acc_stderr,none": 0.00491050150117546,
+      "alias": " - kmmlu_other"
+    },
+    "kmmlu_stem": {
+      "acc,none": 0.7154545454545455,
+      "acc_stderr,none": 0.004384434644774813,
+      "alias": " - kmmlu_stem"
+    }
+  },
+  "group_subtasks": {
+    "kmmlu_humss": [
+      "kmmlu_criminal_law",
+      "kmmlu_education",
+      "kmmlu_law",
+      "kmmlu_economics",
+      "kmmlu_social_welfare",
+      "kmmlu_taxation",
+      "kmmlu_accounting",
+      "kmmlu_political_science_and_sociology",
+      "kmmlu_management",
+      "kmmlu_korean_history",
+      "kmmlu_psychology"
+    ],
+    "kmmlu_applied_science": [
+      "kmmlu_nondestructive_testing",
+      "kmmlu_gas_technology_and_engineering",
+      "kmmlu_maritime_engineering",
+      "kmmlu_energy_management",
+      "kmmlu_geomatics",
+      "kmmlu_environmental_science",
+      "kmmlu_industrial_engineer",
+      "kmmlu_machine_design_and_manufacturing",
+      "kmmlu_telecommunications_and_wireless_technology",
+      "kmmlu_electronics_engineering",
+      "kmmlu_railway_and_automotive_engineering",
+      "kmmlu_aviation_engineering_and_maintenance"
+    ],
+    "kmmlu_other": [
+      "kmmlu_public_safety",
+      "kmmlu_marketing",
+      "kmmlu_health",
+      "kmmlu_patent",
+      "kmmlu_food_processing",
+      "kmmlu_refrigerating_machinery",
+      "kmmlu_fashion",
+      "kmmlu_agricultural_sciences",
+      "kmmlu_construction",
+      "kmmlu_real_estate",
+      "kmmlu_interior_architecture_and_design"
+    ],
+    "kmmlu_stem": [
+      "kmmlu_math",
+      "kmmlu_ecology",
+      "kmmlu_electrical_engineering",
+      "kmmlu_materials_engineering",
+      "kmmlu_chemical_engineering",
+      "kmmlu_chemistry",
+      "kmmlu_computer_science",
+      "kmmlu_mechanical_engineering",
+      "kmmlu_biology",
+      "kmmlu_information_technology",
+      "kmmlu_civil_engineering"
+    ],
+    "kmmlu": [
+      "kmmlu_stem",
+      "kmmlu_other",
+      "kmmlu_applied_science",
+      "kmmlu_humss"
+    ]
+  },
+  "configs": {
+    "kmmlu_accounting": {
+      "task": "kmmlu_accounting",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Accounting",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_agricultural_sciences": {
+      "task": "kmmlu_agricultural_sciences",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Agricultural-Sciences",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_aviation_engineering_and_maintenance": {
+      "task": "kmmlu_aviation_engineering_and_maintenance",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Aviation-Engineering-and-Maintenance",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_biology": {
+      "task": "kmmlu_biology",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Biology",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_chemical_engineering": {
+      "task": "kmmlu_chemical_engineering",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Chemical-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_chemistry": {
+      "task": "kmmlu_chemistry",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Chemistry",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_civil_engineering": {
+      "task": "kmmlu_civil_engineering",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Civil-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_computer_science": {
+      "task": "kmmlu_computer_science",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Computer-Science",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_construction": {
+      "task": "kmmlu_construction",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Construction",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_criminal_law": {
+      "task": "kmmlu_criminal_law",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Criminal-Law",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_ecology": {
+      "task": "kmmlu_ecology",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Ecology",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_economics": {
+      "task": "kmmlu_economics",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Economics",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_education": {
+      "task": "kmmlu_education",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Education",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_electrical_engineering": {
+      "task": "kmmlu_electrical_engineering",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Electrical-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_electronics_engineering": {
+      "task": "kmmlu_electronics_engineering",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Electronics-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_energy_management": {
+      "task": "kmmlu_energy_management",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Energy-Management",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_environmental_science": {
+      "task": "kmmlu_environmental_science",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Environmental-Science",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_fashion": {
+      "task": "kmmlu_fashion",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Fashion",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_food_processing": {
+      "task": "kmmlu_food_processing",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Food-Processing",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_gas_technology_and_engineering": {
+      "task": "kmmlu_gas_technology_and_engineering",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Gas-Technology-and-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_geomatics": {
+      "task": "kmmlu_geomatics",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Geomatics",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_health": {
+      "task": "kmmlu_health",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Health",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_industrial_engineer": {
+      "task": "kmmlu_industrial_engineer",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Industrial-Engineer",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_information_technology": {
+      "task": "kmmlu_information_technology",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Information-Technology",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_interior_architecture_and_design": {
+      "task": "kmmlu_interior_architecture_and_design",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Interior-Architecture-and-Design",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_korean_history": {
+      "task": "kmmlu_korean_history",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Korean-History",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_law": {
+      "task": "kmmlu_law",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Law",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_machine_design_and_manufacturing": {
+      "task": "kmmlu_machine_design_and_manufacturing",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Machine-Design-and-Manufacturing",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_management": {
+      "task": "kmmlu_management",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Management",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_maritime_engineering": {
+      "task": "kmmlu_maritime_engineering",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Maritime-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_marketing": {
+      "task": "kmmlu_marketing",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Marketing",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_materials_engineering": {
+      "task": "kmmlu_materials_engineering",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Materials-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_math": {
+      "task": "kmmlu_math",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Math",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_mechanical_engineering": {
+      "task": "kmmlu_mechanical_engineering",
+      "tag": "kmmlu_stem_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Mechanical-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_nondestructive_testing": {
+      "task": "kmmlu_nondestructive_testing",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Nondestructive-Testing",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_patent": {
+      "task": "kmmlu_patent",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Patent",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_political_science_and_sociology": {
+      "task": "kmmlu_political_science_and_sociology",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Political-Science-and-Sociology",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_psychology": {
+      "task": "kmmlu_psychology",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Psychology",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_public_safety": {
+      "task": "kmmlu_public_safety",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Public-Safety",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_railway_and_automotive_engineering": {
+      "task": "kmmlu_railway_and_automotive_engineering",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Railway-and-Automotive-Engineering",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_real_estate": {
+      "task": "kmmlu_real_estate",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Real-Estate",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_refrigerating_machinery": {
+      "task": "kmmlu_refrigerating_machinery",
+      "tag": "kmmlu_other_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Refrigerating-Machinery",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_social_welfare": {
+      "task": "kmmlu_social_welfare",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Social-Welfare",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_taxation": {
+      "task": "kmmlu_taxation",
+      "tag": "kmmlu_humss_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Taxation",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    },
+    "kmmlu_telecommunications_and_wireless_technology": {
+      "task": "kmmlu_telecommunications_and_wireless_technology",
+      "tag": "kmmlu_applied_science_tasks",
+      "dataset_path": "HAERAE-HUB/KMMLU",
+      "dataset_name": "Telecommunications-and-Wireless-Technology",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "{{question.strip()}}\nA. {{A}}\nB. {{B}}\nC. {{C}}\nD. {{D}}\n정답：",
+      "doc_to_target": "{{answer-1}}",
+      "unsafe_code": false,
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0,
+        "pretrained": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+        "trust_remote_code": true,
+        "tensor_parallel_size": 8,
+        "gpu_memory_utilization": 0.8,
+        "max_length": 6144,
+        "max_gen_toks": 4096
+      }
+    }
+  },
+  "versions": {
+    "kmmlu": 2.0,
+    "kmmlu_accounting": 2.0,
+    "kmmlu_agricultural_sciences": 2.0,
+    "kmmlu_applied_science": 2.0,
+    "kmmlu_aviation_engineering_and_maintenance": 2.0,
+    "kmmlu_biology": 2.0,
+    "kmmlu_chemical_engineering": 2.0,
+    "kmmlu_chemistry": 2.0,
+    "kmmlu_civil_engineering": 2.0,
+    "kmmlu_computer_science": 2.0,
+    "kmmlu_construction": 2.0,
+    "kmmlu_criminal_law": 2.0,
+    "kmmlu_ecology": 2.0,
+    "kmmlu_economics": 2.0,
+    "kmmlu_education": 2.0,
+    "kmmlu_electrical_engineering": 2.0,
+    "kmmlu_electronics_engineering": 2.0,
+    "kmmlu_energy_management": 2.0,
+    "kmmlu_environmental_science": 2.0,
+    "kmmlu_fashion": 2.0,
+    "kmmlu_food_processing": 2.0,
+    "kmmlu_gas_technology_and_engineering": 2.0,
+    "kmmlu_geomatics": 2.0,
+    "kmmlu_health": 2.0,
+    "kmmlu_humss": 2.0,
+    "kmmlu_industrial_engineer": 2.0,
+    "kmmlu_information_technology": 2.0,
+    "kmmlu_interior_architecture_and_design": 2.0,
+    "kmmlu_korean_history": 2.0,
+    "kmmlu_law": 2.0,
+    "kmmlu_machine_design_and_manufacturing": 2.0,
+    "kmmlu_management": 2.0,
+    "kmmlu_maritime_engineering": 2.0,
+    "kmmlu_marketing": 2.0,
+    "kmmlu_materials_engineering": 2.0,
+    "kmmlu_math": 2.0,
+    "kmmlu_mechanical_engineering": 2.0,
+    "kmmlu_nondestructive_testing": 2.0,
+    "kmmlu_other": 2.0,
+    "kmmlu_patent": 2.0,
+    "kmmlu_political_science_and_sociology": 2.0,
+    "kmmlu_psychology": 2.0,
+    "kmmlu_public_safety": 2.0,
+    "kmmlu_railway_and_automotive_engineering": 2.0,
+    "kmmlu_real_estate": 2.0,
+    "kmmlu_refrigerating_machinery": 2.0,
+    "kmmlu_social_welfare": 2.0,
+    "kmmlu_stem": 2.0,
+    "kmmlu_taxation": 2.0,
+    "kmmlu_telecommunications_and_wireless_technology": 2.0
+  },
+  "n-shot": {
+    "kmmlu_accounting": 5,
+    "kmmlu_agricultural_sciences": 5,
+    "kmmlu_aviation_engineering_and_maintenance": 5,
+    "kmmlu_biology": 5,
+    "kmmlu_chemical_engineering": 5,
+    "kmmlu_chemistry": 5,
+    "kmmlu_civil_engineering": 5,
+    "kmmlu_computer_science": 5,
+    "kmmlu_construction": 5,
+    "kmmlu_criminal_law": 5,
+    "kmmlu_ecology": 5,
+    "kmmlu_economics": 5,
+    "kmmlu_education": 5,
+    "kmmlu_electrical_engineering": 5,
+    "kmmlu_electronics_engineering": 5,
+    "kmmlu_energy_management": 5,
+    "kmmlu_environmental_science": 5,
+    "kmmlu_fashion": 5,
+    "kmmlu_food_processing": 5,
+    "kmmlu_gas_technology_and_engineering": 5,
+    "kmmlu_geomatics": 5,
+    "kmmlu_health": 5,
+    "kmmlu_industrial_engineer": 5,
+    "kmmlu_information_technology": 5,
+    "kmmlu_interior_architecture_and_design": 5,
+    "kmmlu_korean_history": 5,
+    "kmmlu_law": 5,
+    "kmmlu_machine_design_and_manufacturing": 5,
+    "kmmlu_management": 5,
+    "kmmlu_maritime_engineering": 5,
+    "kmmlu_marketing": 5,
+    "kmmlu_materials_engineering": 5,
+    "kmmlu_math": 5,
+    "kmmlu_mechanical_engineering": 5,
+    "kmmlu_nondestructive_testing": 5,
+    "kmmlu_patent": 5,
+    "kmmlu_political_science_and_sociology": 5,
+    "kmmlu_psychology": 5,
+    "kmmlu_public_safety": 5,
+    "kmmlu_railway_and_automotive_engineering": 5,
+    "kmmlu_real_estate": 5,
+    "kmmlu_refrigerating_machinery": 5,
+    "kmmlu_social_welfare": 5,
+    "kmmlu_taxation": 5,
+    "kmmlu_telecommunications_and_wireless_technology": 5
+  },
+  "higher_is_better": {
+    "kmmlu": {
+      "acc": true
+    },
+    "kmmlu_accounting": {
+      "acc": true
+    },
+    "kmmlu_agricultural_sciences": {
+      "acc": true
+    },
+    "kmmlu_applied_science": {
+      "acc": true
+    },
+    "kmmlu_aviation_engineering_and_maintenance": {
+      "acc": true
+    },
+    "kmmlu_biology": {
+      "acc": true
+    },
+    "kmmlu_chemical_engineering": {
+      "acc": true
+    },
+    "kmmlu_chemistry": {
+      "acc": true
+    },
+    "kmmlu_civil_engineering": {
+      "acc": true
+    },
+    "kmmlu_computer_science": {
+      "acc": true
+    },
+    "kmmlu_construction": {
+      "acc": true
+    },
+    "kmmlu_criminal_law": {
+      "acc": true
+    },
+    "kmmlu_ecology": {
+      "acc": true
+    },
+    "kmmlu_economics": {
+      "acc": true
+    },
+    "kmmlu_education": {
+      "acc": true
+    },
+    "kmmlu_electrical_engineering": {
+      "acc": true
+    },
+    "kmmlu_electronics_engineering": {
+      "acc": true
+    },
+    "kmmlu_energy_management": {
+      "acc": true
+    },
+    "kmmlu_environmental_science": {
+      "acc": true
+    },
+    "kmmlu_fashion": {
+      "acc": true
+    },
+    "kmmlu_food_processing": {
+      "acc": true
+    },
+    "kmmlu_gas_technology_and_engineering": {
+      "acc": true
+    },
+    "kmmlu_geomatics": {
+      "acc": true
+    },
+    "kmmlu_health": {
+      "acc": true
+    },
+    "kmmlu_humss": {
+      "acc": true
+    },
+    "kmmlu_industrial_engineer": {
+      "acc": true
+    },
+    "kmmlu_information_technology": {
+      "acc": true
+    },
+    "kmmlu_interior_architecture_and_design": {
+      "acc": true
+    },
+    "kmmlu_korean_history": {
+      "acc": true
+    },
+    "kmmlu_law": {
+      "acc": true
+    },
+    "kmmlu_machine_design_and_manufacturing": {
+      "acc": true
+    },
+    "kmmlu_management": {
+      "acc": true
+    },
+    "kmmlu_maritime_engineering": {
+      "acc": true
+    },
+    "kmmlu_marketing": {
+      "acc": true
+    },
+    "kmmlu_materials_engineering": {
+      "acc": true
+    },
+    "kmmlu_math": {
+      "acc": true
+    },
+    "kmmlu_mechanical_engineering": {
+      "acc": true
+    },
+    "kmmlu_nondestructive_testing": {
+      "acc": true
+    },
+    "kmmlu_other": {
+      "acc": true
+    },
+    "kmmlu_patent": {
+      "acc": true
+    },
+    "kmmlu_political_science_and_sociology": {
+      "acc": true
+    },
+    "kmmlu_psychology": {
+      "acc": true
+    },
+    "kmmlu_public_safety": {
+      "acc": true
+    },
+    "kmmlu_railway_and_automotive_engineering": {
+      "acc": true
+    },
+    "kmmlu_real_estate": {
+      "acc": true
+    },
+    "kmmlu_refrigerating_machinery": {
+      "acc": true
+    },
+    "kmmlu_social_welfare": {
+      "acc": true
+    },
+    "kmmlu_stem": {
+      "acc": true
+    },
+    "kmmlu_taxation": {
+      "acc": true
+    },
+    "kmmlu_telecommunications_and_wireless_technology": {
+      "acc": true
+    }
+  },
+  "n-samples": {
+    "kmmlu_math": {
+      "original": 300,
+      "effective": 300
+    },
+    "kmmlu_ecology": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_electrical_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_materials_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_chemical_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_chemistry": {
+      "original": 600,
+      "effective": 600
+    },
+    "kmmlu_computer_science": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_mechanical_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_biology": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_information_technology": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_civil_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_public_safety": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_marketing": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_health": {
+      "original": 100,
+      "effective": 100
+    },
+    "kmmlu_patent": {
+      "original": 100,
+      "effective": 100
+    },
+    "kmmlu_food_processing": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_refrigerating_machinery": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_fashion": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_agricultural_sciences": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_construction": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_real_estate": {
+      "original": 200,
+      "effective": 200
+    },
+    "kmmlu_interior_architecture_and_design": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_nondestructive_testing": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_gas_technology_and_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_maritime_engineering": {
+      "original": 600,
+      "effective": 600
+    },
+    "kmmlu_energy_management": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_geomatics": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_environmental_science": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_industrial_engineer": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_machine_design_and_manufacturing": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_telecommunications_and_wireless_technology": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_electronics_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_railway_and_automotive_engineering": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_aviation_engineering_and_maintenance": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_criminal_law": {
+      "original": 200,
+      "effective": 200
+    },
+    "kmmlu_education": {
+      "original": 100,
+      "effective": 100
+    },
+    "kmmlu_law": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_economics": {
+      "original": 130,
+      "effective": 130
+    },
+    "kmmlu_social_welfare": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_taxation": {
+      "original": 200,
+      "effective": 200
+    },
+    "kmmlu_accounting": {
+      "original": 100,
+      "effective": 100
+    },
+    "kmmlu_political_science_and_sociology": {
+      "original": 300,
+      "effective": 300
+    },
+    "kmmlu_management": {
+      "original": 1000,
+      "effective": 1000
+    },
+    "kmmlu_korean_history": {
+      "original": 100,
+      "effective": 100
+    },
+    "kmmlu_psychology": {
+      "original": 1000,
+      "effective": 1000
+    }
+  },
+  "config": {
+    "model": "vllm",
+    "model_args": "pretrained=/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915,trust_remote_code=True,tensor_parallel_size=8,gpu_memory_utilization=0.8,max_length=6144,max_gen_toks=4096",
+    "batch_size": "auto",
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {
+      "max_gen_toks": 8192,
+      "temperature": 0.0,
+      "top_p": 0.95
+    },
+    "random_seed": 42,
+    "numpy_seed": 42,
+    "torch_seed": 42,
+    "fewshot_seed": 42
+  },
+  "git_hash": "5fbc9ee0",
+  "date": 1762843070.0223897,
+  "pretty_env_info": "PyTorch version: 2.8.0+cu128\nIs debug build: False\nCUDA used to build PyTorch: 12.8\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 22.04.5 LTS (x86_64)\nGCC version: (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0\nClang version: Could not collect\nCMake version: version 3.22.1\nLibc version: glibc-2.35\n\nPython version: 3.12.12 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 20:16:04) [GCC 11.2.0] (64-bit runtime)\nPython platform: Linux-6.8.0-1036-aws-x86_64-with-glibc2.35\nIs CUDA available: True\nCUDA runtime version: 12.8.93\nCUDA_MODULE_LOADING set to: LAZY\nGPU models and configuration: \nGPU 0: NVIDIA H200\nGPU 1: NVIDIA H200\nGPU 2: NVIDIA H200\nGPU 3: NVIDIA H200\nGPU 4: NVIDIA H200\nGPU 5: NVIDIA H200\nGPU 6: NVIDIA H200\nGPU 7: NVIDIA H200\n\nNvidia driver version: 570.172.08\ncuDNN version: Could not collect\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nArchitecture:                         x86_64\nCPU op-mode(s):                       32-bit, 64-bit\nAddress sizes:                        46 bits physical, 48 bits virtual\nByte Order:                           Little Endian\nCPU(s):                               192\nOn-line CPU(s) list:                  0-191\nVendor ID:                            GenuineIntel\nModel name:                           Intel(R) Xeon(R) Platinum 8488C\nCPU family:                           6\nModel:                                143\nThread(s) per core:                   2\nCore(s) per socket:                   48\nSocket(s):                            2\nStepping:                             8\nBogoMIPS:                             4800.00\nFlags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq monitor ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd ida arat avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq rdpid cldemote movdiri movdir64b md_clear serialize amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities\nHypervisor vendor:                    KVM\nVirtualization type:                  full\nL1d cache:                            4.5 MiB (96 instances)\nL1i cache:                            3 MiB (96 instances)\nL2 cache:                             192 MiB (96 instances)\nL3 cache:                             210 MiB (2 instances)\nNUMA node(s):                         2\nNUMA node0 CPU(s):                    0-47,96-143\nNUMA node1 CPU(s):                    48-95,144-191\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected\n\nVersions of relevant libraries:\n[pip3] numpy==2.2.6\n[pip3] nvidia-cublas-cu12==12.8.4.1\n[pip3] nvidia-cuda-cupti-cu12==12.8.90\n[pip3] nvidia-cuda-nvrtc-cu12==12.8.93\n[pip3] nvidia-cuda-runtime-cu12==12.8.90\n[pip3] nvidia-cudnn-cu12==9.10.2.21\n[pip3] nvidia-cufft-cu12==11.3.3.83\n[pip3] nvidia-curand-cu12==10.3.9.90\n[pip3] nvidia-cusolver-cu12==11.7.3.90\n[pip3] nvidia-cusparse-cu12==12.5.8.93\n[pip3] nvidia-cusparselt-cu12==0.7.1\n[pip3] nvidia-nccl-cu12==2.27.3\n[pip3] nvidia-nvjitlink-cu12==12.8.93\n[pip3] nvidia-nvtx-cu12==12.8.90\n[pip3] torch==2.8.0\n[pip3] torchaudio==2.8.0\n[pip3] torchvision==0.23.0\n[pip3] triton==3.4.0\n[conda] numpy                                2.2.6            pypi_0           pypi\n[conda] nvidia-cublas-cu12                   12.8.4.1         pypi_0           pypi\n[conda] nvidia-cuda-cupti-cu12               12.8.90          pypi_0           pypi\n[conda] nvidia-cuda-nvrtc-cu12               12.8.93          pypi_0           pypi\n[conda] nvidia-cuda-runtime-cu12             12.8.90          pypi_0           pypi\n[conda] nvidia-cudnn-cu12                    9.10.2.21        pypi_0           pypi\n[conda] nvidia-cufft-cu12                    11.3.3.83        pypi_0           pypi\n[conda] nvidia-curand-cu12                   10.3.9.90        pypi_0           pypi\n[conda] nvidia-cusolver-cu12                 11.7.3.90        pypi_0           pypi\n[conda] nvidia-cusparse-cu12                 12.5.8.93        pypi_0           pypi\n[conda] nvidia-cusparselt-cu12               0.7.1            pypi_0           pypi\n[conda] nvidia-nccl-cu12                     2.27.3           pypi_0           pypi\n[conda] nvidia-nvjitlink-cu12                12.8.93          pypi_0           pypi\n[conda] nvidia-nvtx-cu12                     12.8.90          pypi_0           pypi\n[conda] torch                                2.8.0            pypi_0           pypi\n[conda] torchaudio                           2.8.0            pypi_0           pypi\n[conda] torchvision                          0.23.0           pypi_0           pypi\n[conda] triton                               3.4.0            pypi_0           pypi",
+  "transformers_version": "4.57.1",
+  "lm_eval_version": "0.4.9.1",
+  "upper_git_hash": "5fbc9ee029d68b93de58498be2335b5f33258743",
+  "tokenizer_pad_token": [
+    "<|pad|>",
+    "163692"
+  ],
+  "tokenizer_eos_token": [
+    "<|im_end|>",
+    "163704"
+  ],
+  "tokenizer_bos_token": [
+    "<|endoftext|>",
+    "163691"
+  ],
+  "eot_token_id": 163704,
+  "max_length": 6144,
+  "task_hashes": {
+    "kmmlu_math": "bf033928b8e4a3b8fb3886da179cda510c66993d9413e0b02b2aea644f519a97",
+    "kmmlu_ecology": "447a8187e5158f8e4b5142a089525b7b79dde1bb9454d1379118f6225d966af7",
+    "kmmlu_electrical_engineering": "808df2a6f83598aa242d47fe8ae59edf03157551485c7722a1ed1070987452b8",
+    "kmmlu_materials_engineering": "87eefe74de019c781e5d0486f8a8f67854f5a405ded026d616b32821208be920",
+    "kmmlu_chemical_engineering": "a3fc1d03044b252d0b6f15098be36fcb5ead37f2840f56c70fdb3cffcf091bca",
+    "kmmlu_chemistry": "593f4019d1a6cc656d7bb9d09525aa8a8164aac4f96c64f92589cd8bbf004a9c",
+    "kmmlu_computer_science": "e026960b37ac04c3bdd32a659d8acb34041ecee96aca49a6890c091640bd6d87",
+    "kmmlu_mechanical_engineering": "605073b235861c0621742197c84b9e6559cd60a7d20ba80ca45f5c709ae61b26",
+    "kmmlu_biology": "1db633c373700a27f4f5e966b521e1acc95c553fb7a213c8cc9a5ccff398d189",
+    "kmmlu_information_technology": "a0a29110ad9eed38da18a6df23a1dad7806346efcc72a698bea7ed6ccb73ea65",
+    "kmmlu_civil_engineering": "c580f78c0e94517021bfec98c97615debc42bfe582f5db3481c198035aeae327",
+    "kmmlu_public_safety": "edaaaac3eb3ee7f44762378fe160c0cd7139d8b0db790860251d7e364ec930f7",
+    "kmmlu_marketing": "147775460176bfba927cb6083f07af7b288c2ae067d9587e815e832363ba5f07",
+    "kmmlu_health": "c726017fa374aff69c689b929be32569079695a01107a463b56a05f78e92c165",
+    "kmmlu_patent": "14d94f70e981c30a54b4add76bbe71fa0ec80c248ae084f4976714f8d8dfe95b",
+    "kmmlu_food_processing": "f7408bedeaef2693a9828f47aaffd9e89387376dab288d96586407e3a5b175c3",
+    "kmmlu_refrigerating_machinery": "b33ce778b5c40ccd04d5560490a753bffd6d546873bb5107f26f9ca472243de4",
+    "kmmlu_fashion": "335d553c6dad0f68b6323bb0823278c48adf9d2e902821b66df0c11d901788d4",
+    "kmmlu_agricultural_sciences": "64048e4627a27d9587b86db34cd4e01b079f0c86a504b244670342914d36a194",
+    "kmmlu_construction": "58ab3e998972a73533476b2da83c082437ecc79413f920a05046a3b33b8b9233",
+    "kmmlu_real_estate": "62c60e401a956316d4cb6d3db8846523bdca9db75c46fea925699456563bf9ee",
+    "kmmlu_interior_architecture_and_design": "8668fc5eced1a6023cf7894c3f2126513820b36e247bbf014f6a48efc0f03a52",
+    "kmmlu_nondestructive_testing": "f35e60c808a05c582d247020d6a2a140c6e83ea65f6158d6dc2369f461e55d1b",
+    "kmmlu_gas_technology_and_engineering": "581e75ace8439b0a111c8e509fc378b79a05946e19ca3640bacff89ccdcaaceb",
+    "kmmlu_maritime_engineering": "0205fb5226641f734c8623d33f4354d8d5927212dd403a7e89fab06bb46b1a78",
+    "kmmlu_energy_management": "b66b7f20beb03a6e9507ebb6aebf6b4e429f607b5f2b6b690bf99c5b4eaffd27",
+    "kmmlu_geomatics": "d7f3826c0c19b6738812dd70d555477a42948aab410523cee2c753aad9dee997",
+    "kmmlu_environmental_science": "5c8e19a51229ef20fd33aa51554876be2a552849ed98328ed24c00a34b864dd8",
+    "kmmlu_industrial_engineer": "98825a754a0b46f0ef6c6e13647ed74a4792740f2b0dc49d34e05fd8fec88b69",
+    "kmmlu_machine_design_and_manufacturing": "f088083dbeea71ca819969a8b5e8484fcd6c3dd37a839f09ad92831e544c5a95",
+    "kmmlu_telecommunications_and_wireless_technology": "3b078ae256034cfc0658137a81ae6efa91ec1a7e09d3e5786381a202b6baf44e",
+    "kmmlu_electronics_engineering": "4b5292d8221dcdcd558de446b75fa295593d69c24bc98dd7d24a2d0d3765e0ad",
+    "kmmlu_railway_and_automotive_engineering": "d6999a8eeba5d9ae04ee04cf9c77cc4da81f8d431a38e911158cd4fded104773",
+    "kmmlu_aviation_engineering_and_maintenance": "c913e15f1ceb533bd84a6d8e4a6229105d4e57f197c51181c7a9f47d3d1987fa",
+    "kmmlu_criminal_law": "d30363d2846966ea6d25ec1b52202307bf48709650d605b5974beb1f5c7ccf7e",
+    "kmmlu_education": "cca83704921fbd44ffb9eaf857a3559f71b9ba187195e939fe6d59c2c9625778",
+    "kmmlu_law": "5cb22e0f010bb2bd761becb4ccc87f213b68fd3a2d8b7e146d4e58aa13eee962",
+    "kmmlu_economics": "aa0a24e9644bcfe4523c53d869ab633795881d1d1ec1dbc357595c4bafa8dcc3",
+    "kmmlu_social_welfare": "2faa0f48f4eac3bf3b06cdb2bdeb711cd13cd88a606921c471ce713bcc0f40f4",
+    "kmmlu_taxation": "664bf1da25cdef3c41b21483771eb2744a2f51d8a008d638a69ee1e2ec3d75d9",
+    "kmmlu_accounting": "222f373aad273709f02848831c6645ec7e5908c14930438cff0b2c48038d1115",
+    "kmmlu_political_science_and_sociology": "1386eb820eff144c3eb56e543e51337db1dd5ac131bf2444daa6bcc5a6a352a2",
+    "kmmlu_management": "27b656c35f603998dea86653cb1b8a365e8f2d1f2c17fdda270738d53447f9e9",
+    "kmmlu_korean_history": "d8a471e7443eaa71a8e3077ad62f22bdb871416501df2dd2e027c405685cb2a2",
+    "kmmlu_psychology": "727b71519247ff0daa8c75abd041bcde1e8fffe1f5a7e42840e52db26c9d1a1a"
+  },
+  "model_source": "vllm",
+  "model_name": "/wbl/post-training/results/Qwen3-30B-A3B-CPT-r250915",
+  "model_name_sanitized": "__wbl__post-training__results__Qwen3-30B-A3B-CPT-r250915",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 3688951.304669025,
+  "end_time": 3690696.961729325,
+  "total_evaluation_time_seconds": "1745.6570603"
+}

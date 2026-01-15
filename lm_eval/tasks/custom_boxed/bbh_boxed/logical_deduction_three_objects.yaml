@@ -1,0 +1,4 @@
+dataset_name: "logical_deduction_three_objects"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_logical_deduction_three_objects"
+

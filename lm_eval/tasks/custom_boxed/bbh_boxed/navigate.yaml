@@ -1,0 +1,4 @@
+dataset_name: "navigate"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_navigate"
+

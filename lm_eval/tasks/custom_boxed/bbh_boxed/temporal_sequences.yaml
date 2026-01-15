@@ -1,0 +1,4 @@
+dataset_name: "temporal_sequences"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_temporal_sequences"
+

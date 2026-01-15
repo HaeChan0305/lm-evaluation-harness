@@ -1,0 +1,28 @@
+mode: no-think
+invalid samples grouped by reason
+
+contains '</think>': 1
+- sample #1 (line 325)
+  [response 1] <<The Lesson of Laziness>>  
+Why not study  
+When the future waits  
+For your choice  
+
+******  
+
+<<The Cost of Carelessness>>  
+Why not learn  
+When the world is wide  
+For your chance  
+</think><<The Lesson of Laziness>>  
+Why not study  
+When the future waits  
+For your choice  
+
+******  
+
+<<The Cost of Carelessness>>  
+Why not learn  
+When the world is wide  
+For your chance
+

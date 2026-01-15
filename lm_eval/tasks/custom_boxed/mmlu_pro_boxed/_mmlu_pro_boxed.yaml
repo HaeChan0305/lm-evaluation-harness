@@ -1,0 +1,28 @@
+group: mmlu_pro_boxed
+task:
+  - mmlu_pro_boxed_biology
+  - mmlu_pro_boxed_business
+  - mmlu_pro_boxed_chemistry
+  - mmlu_pro_boxed_computer_science
+  - mmlu_pro_boxed_economics
+  - mmlu_pro_boxed_engineering
+  - mmlu_pro_boxed_health
+  - mmlu_pro_boxed_history
+  - mmlu_pro_boxed_law
+  - mmlu_pro_boxed_math
+  - mmlu_pro_boxed_other
+  - mmlu_pro_boxed_philosophy
+  - mmlu_pro_boxed_physics
+  - mmlu_pro_boxed_psychology
+aggregate_metric_list:
+  - aggregation: mean
+    metric: pass_at_k
+    weight_by_size: true
+    filter_list: boxed-extract
+  - aggregation: mean
+    metric: accuracy_at_k
+    weight_by_size: true
+    filter_list: boxed-extract
+metadata:
+  version: 1.0
+

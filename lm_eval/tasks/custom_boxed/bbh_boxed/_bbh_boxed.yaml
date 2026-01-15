@@ -1,0 +1,41 @@
+group: bbh_boxed
+task:
+  - bbh_boxed_boolean_expressions
+  - bbh_boxed_causal_judgement
+  - bbh_boxed_date_understanding
+  - bbh_boxed_disambiguation_qa
+  - bbh_boxed_dyck_languages
+  - bbh_boxed_formal_fallacies
+  - bbh_boxed_geometric_shapes
+  - bbh_boxed_hyperbaton
+  - bbh_boxed_logical_deduction_five_objects
+  - bbh_boxed_logical_deduction_seven_objects
+  - bbh_boxed_logical_deduction_three_objects
+  - bbh_boxed_movie_recommendation
+  - bbh_boxed_multistep_arithmetic_two
+  - bbh_boxed_navigate
+  - bbh_boxed_object_counting
+  - bbh_boxed_penguins_in_a_table
+  - bbh_boxed_reasoning_about_colored_objects
+  - bbh_boxed_ruin_names
+  - bbh_boxed_salient_translation_error_detection
+  - bbh_boxed_snarks
+  - bbh_boxed_sports_understanding
+  - bbh_boxed_temporal_sequences
+  - bbh_boxed_tracking_shuffled_objects_five_objects
+  - bbh_boxed_tracking_shuffled_objects_seven_objects
+  - bbh_boxed_tracking_shuffled_objects_three_objects
+  - bbh_boxed_web_of_lies
+  - bbh_boxed_word_sorting
+aggregate_metric_list:
+  - metric: pass_at_k
+    aggregation: mean
+    weight_by_size: true
+    filter_list: boxed-extract
+  - metric: accuracy_at_k
+    aggregation: mean
+    weight_by_size: true
+    filter_list: boxed-extract
+metadata:
+  version: 1.0
+

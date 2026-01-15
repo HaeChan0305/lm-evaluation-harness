@@ -1,0 +1,4 @@
+dataset_name: "word_sorting"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_word_sorting"
+

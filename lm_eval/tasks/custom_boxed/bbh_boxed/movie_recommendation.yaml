@@ -1,0 +1,4 @@
+dataset_name: "movie_recommendation"
+include: "_bbh_boxed_template.yaml"
+task: "bbh_boxed_movie_recommendation"
+
